@@ -1,37 +1,37 @@
-# Hi, I am Divyanshi Pal!
+# Hi, I'm Divyanshi Pal 👋
 
-## About Me
+🎓 B.Tech CSE (AI/ML) Student at K.R. Mangalam University
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
+I'm a first-year Computer Science student interested in software development, technology and exploring new areas of computer science.
 
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+## 🛠️ Skills
 
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+| Category | Skills |
+|---|---|
+| Programming | Python |
+| Web Development | HTML, CSS, JavaScript |
+| Operating Systems | Linux |
+| Version Control | Git, GitHub |
+| API Tools | curl, jq |
+| Development Tools | VS Code |
 
-## Technical Skills
+## 📂 Projects
 
-| Category | Technologies |
+### DeveloperPortfolio
+A structured portfolio showcasing my Linux documentation, shell scripting, REST API interaction and GitHub workflow.
 
-|------------|-----------------------------------------------------|
+[View DeveloperPortfolio](https://github.com/divyanshi777-coder/DeveloperPortfolio)
 
-| Languages | Python (Beginner), Bash / Shell Scripting |
+### CSE103 Lab 3 – Git and GitHub
+Academic project demonstrating Git and GitHub fundamentals.
 
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+[View Repository](https://github.com/divyanshi777-coder/cse103-lab-LAB3.git)
 
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+## 🌱 Currently Learning
+- Data Structures
+- Web Development
+- Python Programming
+- Linux and Shell Scripting
 
-## Featured Projects
-
-- [CSE103 Lab — LAB 3](https://github.com/divyanshi777-coder/cse103-lab-LAB3)
-
-Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-
-- Semester 1 lab projects and building daily problem-solving habits
-
-## Connect With Me
-
-- LinkedIn : www.linkedin.com/in/divyanshi-pal-164b37430
-
-- Email : 2601730138@krmu.edu.in
+## 📫 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/divyanshi-pal-164b37430/)
